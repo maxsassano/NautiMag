@@ -1,4 +1,9 @@
 # NautiMag 
+
+<p align="center">
+  <img src="docs/NautiMag-banner.png" alt="NautiMag" width="100%">
+</p>
+
 <img src="Screen/logo.png" height="80"/> 
 
 **Gestione Magazzino Multi-Piattaforma per Piccole e Medie Attività**
