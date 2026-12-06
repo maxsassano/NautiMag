@@ -1,7 +1,7 @@
 # NautiMag 
 
 <p align="center">
-  <img src="docs/NautiMag-banner.png" alt="NautiMag" width="100%">
+  <img src="Screen/NautiMag-banner.png" alt="NautiMag" width="100%">
 </p>
 
 <img src="Screen/logo.png" height="80"/> 
